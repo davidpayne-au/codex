@@ -41,6 +41,13 @@ AGENTS.override.md
 .jest/
 *.tsbuildinfo
 
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
 # logs
 *.log
 npm-debug.log*
